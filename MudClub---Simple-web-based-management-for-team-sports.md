@@ -1,5 +1,4 @@
 # Welcome to the MudClub wiki!
-***
 
 We will try to explain here how the overall architecture and features.
 
