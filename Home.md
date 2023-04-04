@@ -14,7 +14,7 @@ As it is ([v0.6a](https://github.com/iangullo/mudclub/releases/tag/MudClub-0.6a)
 
 Access to who can do what depends on the user role and ownership (e.g. only a teams coach can edit that teams training sessions).
 
-## Interface
+## [Interface](https://github.com/iangullo/mudclub/wiki/Interface)
 * **MudClub Topbar:** Offers responsive application topbar menus.
 * **Mudclub sections:** Views for each part of the application. Relying heavily on custom ViewComponents.
 
