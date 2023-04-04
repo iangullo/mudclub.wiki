@@ -1,1 +1,1 @@
-(c) Iván González Angullo (iangullo@gmail.com)
+MudClub (c) Iván González Angullo (iangullo@gmail.com)
