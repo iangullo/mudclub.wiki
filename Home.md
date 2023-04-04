@@ -19,7 +19,7 @@ Access to who can do what depends on the user role and ownership (e.g. only a te
 * **Mudclub sections:** Views for each part of the application. Relying heavily on custom ViewComponents - especially FieldsComponent.
 
 
-## Architecture
+## [Architecture](https://github.com/iangullo/mudclub/wiki/Architecture)
 * **Components:** Several custom ViewComponents designed to minimise repetitive HTML coding in Views and Helpers
 * **Controllers:** Perform all data preparation and actions - leverage Helper & Components to maximize "ruby" coding vs HTML or CSS.
 * **Models:** Object management - including associations and custom information access.
