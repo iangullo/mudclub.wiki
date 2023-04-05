@@ -60,7 +60,8 @@ end
 		</div>
 		<!-- REST OF HTML TOPBAR CONTENT -->
 	</div>
-</nav>```
+</nav>
+```
 
 ## Controllers
 Perform all data preparation and actions - leverage Helper & Components to maximize "ruby" coding vs HTML or CSS.
