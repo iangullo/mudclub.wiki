@@ -3,14 +3,15 @@ MudCLub offers a responsive user interface to access the different features.
 
 ## Topbar: General menus
 Offer Quick access to general navigation usign buttons & dropdowns. Tailored to the user profile.
-![topbar-full](https://user-images.githubusercontent.com/87307767/230015945-48c263c9-8907-45e7-8aa2-87d6a4962931.png)
 
-![topbar-mini](https://user-images.githubusercontent.com/87307767/230015959-96201a9b-a372-405f-9aa6-a4858ead99e5.png)
+![Topbar-full](https://user-images.githubusercontent.com/87307767/230116800-588f314e-9fd8-44c3-883d-afdde050579c.png)
+
+![Topbar-mini](https://user-images.githubusercontent.com/87307767/230116860-0db71029-a6e3-42ec-9c79-77eb7c21a9de.png)
 
 ## Teams
 Access the user's teams for this season or all teams for a specific season. Teams can be created and deleted only by an administrator. They can be managed by their coaches or an administrator.
 
-![Team-show](https://user-images.githubusercontent.com/87307767/230016301-793413e3-9b17-46bf-bce8-1fe192bd30f1.png)
+![Team-show](https://user-images.githubusercontent.com/87307767/230117318-68445939-8536-402f-b908-4d6e323d30c5.png)
 
 ### Team: Roster
 View or edit players that form part of a team.
@@ -30,12 +31,14 @@ View or edit a team training plan per month.
 ### Team: Edit
 Change team name, category, division, home-court, applicable rules (conceived for basketball) and coaches.
 
-![Team-edit](https://user-images.githubusercontent.com/87307767/230022622-692e9c1c-c0b8-4d82-8ef6-68b9dfa6b3e2.png)
+![Team-edit](https://user-images.githubusercontent.com/87307767/230119382-6f88c849-d909-4b07-a513-6df01bab86b7.png)
 
 ### Team: Calendar
-View upcoming team events and delete or plan new events. Events can be either training sessions, matches or holidays.
+View upcoming team events and delete or plan new events.
 
-![Team-Calendar](https://user-images.githubusercontent.com/87307767/230016662-79adc47c-6004-4933-8306-6dc11c7e6f11.png)
+![Team-Calendar](https://user-images.githubusercontent.com/87307767/230117626-79942e71-3dcc-443f-8824-d1659f2382fd.png)
+
+Events can be either training sessions, matches or holidays.
 
 ![Team-new-event](https://user-images.githubusercontent.com/87307767/230016855-1874bda4-fa52-4271-9f09-0f0c28443c71.png)
 
@@ -69,25 +72,29 @@ A holiday will only have a name. If it is created for the Club season and not fo
 
 ## Drills
 Repository of exercises searchable by title, kind or skills. Drills can be created by users that are also coaches.
+
+![Drill-index](https://user-images.githubusercontent.com/87307767/230117970-aaee6960-57e0-43b8-8570-053f9f684469.png)
+
 A Drill can be edited only by its creator - or an administrator.
 
-![Drill-index](https://user-images.githubusercontent.com/87307767/230018937-9c758e27-c63a-4384-8a24-5f47bc39098a.png)
-
-![Drill-edit](https://user-images.githubusercontent.com/87307767/230018979-021bbdb6-b5dd-415e-863f-b94e60262fcb.png)
+![Drill-edit](https://user-images.githubusercontent.com/87307767/230118171-b9bd2bf3-0b25-4994-b6ec-9f747660e3dd.png)
 
 ## Management
 ### Club name & logo
 
-![Club-name-logo](https://user-images.githubusercontent.com/87307767/230019086-f4102299-eda1-4ec2-8dd7-f97236f22d16.png)
+![Club-name-logo](https://user-images.githubusercontent.com/87307767/230119061-4b35a789-e18e-486f-8e3e-a7e7401b6923.png)
 
 ### Users
-MusCLub users - idenfied by an email, authenticated with a password and with a defined role (User, Coach, or Admministrator).
-![User-index](https://user-images.githubusercontent.com/87307767/230019714-e4b88252-da66-4bcb-a738-535165c31739.png)
+MudCLub users - idenfied by an email, authenticated with a password and with a defined role (User, Coach, or Admministrator).
+
+![User-index](https://user-images.githubusercontent.com/87307767/230118268-b8bfb150-2406-47f8-b4a1-0209bfd237bd.png)
+
+![User-edit](https://user-images.githubusercontent.com/87307767/230118310-61a2b7e8-2df2-46a4-8f2d-5a21ef8a8bee.png)
 
 ### Categories
 Different categories of competition defined by name, age group and sex.
 
-![Category-index](https://user-images.githubusercontent.com/87307767/230019157-48cf1076-9e4b-4e45-9536-00119beea8a1.png)
+![Category-index](https://user-images.githubusercontent.com/87307767/230119151-499be154-53c5-4557-8f69-de52ac2cbed0.png)
 
 ### Divisions
 Define the different divisions in which the club competes.
@@ -95,10 +102,10 @@ Define the different divisions in which the club competes.
 ![Division-index](https://user-images.githubusercontent.com/87307767/230019203-cf6e69e6-ccab-4ebe-b56e-263f29497636.png)
 
 ### Seasons
-
-![Season-index](https://user-images.githubusercontent.com/87307767/230019303-03ee70a1-403e-4023-8955-247ddc937421.png)
-
 Manage Club Seasons, including.
+
+![Season-index](https://user-images.githubusercontent.com/87307767/230118506-451d590e-e7f6-4c28-8403-f4fd676ea767.png)
+
 * Create/Edit a season with start and end dates.
 
 ![Season-edit](https://user-images.githubusercontent.com/87307767/230019356-94e465ac-82c7-4d32-a8a8-16e239525ecf.png)
@@ -117,9 +124,15 @@ Manage Club Seasons, including.
 
 ### Players
 ### Coaches
+Keep track of club coaches.
+
+![Coach-show](https://user-images.githubusercontent.com/87307767/230118918-342d9610-54aa-4e32-8f25-1cf7e0501563.png)
+
+
 ### Locations
 Keep track of game & training court locations.
 
 ![Location-index](https://user-images.githubusercontent.com/87307767/230021186-9d9ebbaf-0259-46ba-b738-4d2636284063.png)
 
-![Location-edit](https://user-images.githubusercontent.com/87307767/230021231-3b0b57a4-b0eb-43bb-a2bf-edf7738fd2d5.png)
+![Location-edit](https://user-images.githubusercontent.com/87307767/230118736-b4966796-75d5-4f33-b74e-a1f32c7d8eed.png)
+
