@@ -21,9 +21,9 @@ Today, only **Linux** is officially supported as a target to host MudClub. Howev
 1. Install: I have prepared an automated [mudclub-installer](https://github.com/iangullo/mudclub-installer/releases/tag/v0.1.0). Tested to work on Debian 12 - appreciate any feedback on other installations (if any). This installer will pull the latest code from the main development branch and try to set the local installation up to be easy to upgrade in the future.
 2. Make sure you can access the IP address of the host where you have deployed MudClub - I strongly advise to use a valid DNS mapping of the server.
 3. Access: Point your favorite web-browser to the IP address of the host where you have installed MudClub.
-  * Default User: "admin@mudclub.org"
-  * Default Password: "mudclub-admin"
-  * Web pages are reponsive and you should be able to access with any modern javascript-capable mobile or PC web browser.
+* **Default User: "admin@mudclub.org"
+* **Default Password: "mudclub-admin"
+* **Web pages are reponsive and you should be able to access with any modern javascript-capable mobile or PC web browser.
 4. Thats it! 
 
 ## [Interface](https://github.com/iangullo/mudclub/wiki/Interface)
