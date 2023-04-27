@@ -4,7 +4,7 @@ MudClub was born to scratch a personal itch: an open source tool to manage my ow
 
 ![Season-index](https://user-images.githubusercontent.com/87307767/230015699-2f359ba8-8baf-4985-9f55-b9fe7ebed214.png)
 
-As it is ([v0.6a](https://github.com/iangullo/mudclub/releases/tag/MudClub-0.6a)) MudClub is a webserver application - ruby on rails - that allows connections (using modern javascript-capable web browsers) to manage any generic team sports club:
+As it is ([v0.7](https://github.com/iangullo/mudclub/releases/tag/v0.7)) MudClub is a webserver application - ruby on rails - that allows connections (using modern javascript-capable web browsers) to manage any generic team sports club:
 * Users - who can connect to the server, with 3 profiles allowed (regular user, coach, and admin).
 * Seasons - dates, teams, locations and practice times for a season.
 * Players
@@ -15,6 +15,16 @@ As it is ([v0.6a](https://github.com/iangullo/mudclub/releases/tag/MudClub-0.6a)
 * Events - Resting dates, training sessions and competitions (matches).
 
 Access to who can do what depends on the user role and ownership (e.g. only a teams coach can edit that teams training sessions).
+
+## [Getting Started]() ##
+Today, only **Linux** is officially supported as a target to host MudClub. However, if you have experience deploying Ruby on Rails apps in other platforms, you should be fine - I would appreciate any feedback on these (if any).
+1. Install: I have prepared an automated installation [mudclub-installer](https://github.com/iangullo/mudclub-installer/releases/tag/v0.1.0). Tested to work on Debian 12 - appreciate any feedback on other installations (if any).
+2. Make sure you can access the IP address of the host where you have deployed MudClub - I strongly advise to use a valid DNS mapping of the server.
+3. Access: Point your favorite web-browser to the IP address of the host where you have installed MudClub.
+  * Default User: "admin@mudclub.org"
+  * Default Password: "mudclub-admin"
+  * Web pages are reponsive and you should be able to access with any modern javascript-capable mobile or PC web browser.
+4. Thats it! 
 
 ## [Interface](https://github.com/iangullo/mudclub/wiki/Interface)
 * **MudClub Topbar:** Offers responsive application topbar menus.
