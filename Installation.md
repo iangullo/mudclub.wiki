@@ -23,6 +23,6 @@ Make sure the server's network router is configured to forward HTTP (and HTTPs) 
 ### SSL encryption
 If you wish to use **SSL** for _**increased security*_ in communications, you will need:
  * Valid DNS entry linked to your server - a Dynaminc DNS such as [Afraid](https://freedns.afraid.org/) is ok.
- * Valid SSL certificates generated for your server & domain name - You can use the free [LetsEncrypt](https://letsencrypt.org/) service and their associated [certbot](https://certbot.eff.org/) to automate this to configure the nginx server SSL.
- * Edit the [nginx-mudclub-ssl](https://github.com/iangullo/mudclub-installer/blob/main/src/config/nginx-mudclub-ssl) template file to use your own domain name and overwirte `/etc/nginx/sites/available/mudclub` with it.
- * Restart nginx service and you should be using SSL to access your MudClub server!
+ * Valid SSL certificates generated for your server & domain name - You can use the free [LetsEncrypt](https://letsencrypt.org/) service and their associated [certbot](https://certbot.eff.org/) to automate this and configure the nginx server.
+ * Edit the [nginx-mudclub-ssl](https://github.com/iangullo/mudclub-installer/blob/main/src/config/nginx-mudclub-ssl) template file to use your own domain name and overwrite `/etc/nginx/sites/available/mudclub` with it.
+ * Restart **nginx** service and you should be using SSL to access your **MudClub** server!
