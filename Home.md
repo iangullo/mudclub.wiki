@@ -18,7 +18,11 @@ Access to who can do what depends on the user role and ownership (e.g. only a te
 
 ## Getting Started:
 Today, only **Linux** is officially supported as a target to host MudClub. However, if you have experience deploying Ruby on Rails apps in other platforms, you should be fine - I would appreciate any feedback on these (if any).
-* **[Install](https://github.com/iangullo/mudclub-installer/wiki#mudclub-installation)** There's an automated installer - tested to work on **Debian 12** - appreciate any feedback on other installations (if any).
+* **Installation**
+  * For Linux systems: Use the [mudclub-installer](https://github.com/iangullo/mudclub-installer/wiki#mudclub-installation) - tested to work on **Debian 12** - appreciate any feedback on other installations (if any).
+  * For OSX: Check this [article](https://medium.com/geekculture/postgresql-rails-and-macos-16248ddcc8ba) has a starting point.
+  * For Windows: No luck there, apart from tutorials on how to setup a development enviroment.
+  * Deploy to the cloud: Use a dedicated (paid) cloud service that supports hosting Rails applications - e.g. [Render](https://render.com/docs/deploy-rails) or [Heroku](https://devcenter.heroku.com/articles/getting-started-with-rails7)
 
 * **Access:** Make sure you can access the IP address of the host where you have deployed MudClub
   * Point your favorite web-browser to the DNS or IP address of the host where you have installed MudClub.
