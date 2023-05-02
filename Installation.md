@@ -1,5 +1,5 @@
 # MudClub: installation
-for Linux systems - This should probably work also in other unices - there's an automated [mudclub-installer](https://github.com/iangullo/mudclub-installer/releases/tag/v0.1.0). Tested to work on **Debian 12** - appreciate any feedback on other installations (if any).
+Available for Linux systems - This should probably work also in other unices - there's an automated [mudclub-installer](https://github.com/iangullo/mudclub-installer/releases/tag/v0.1.0). Tested to work on **Debian 12** - appreciate any feedback on other installations (if any).
 
 This installer performs the following operations:
  1. Pull the latest code from the main development branch to `/srv/rails/mudclub`.
