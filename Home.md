@@ -44,8 +44,8 @@ Make sure you can access the IP address of the host where you have deployed MudC
 * **Views:** HTML views to be served - minimalistic files mostly just rendering Components already created by Controllers.
 * **Database:** Expecting an available PostgreSQL database server with the default configuration expected to be:
     * Enabled _**unaccent**_ PosgreSQL server extension.
-    * username: **_mudclub_**
-    * password: **_EtClausi_** (long story).
+    * username: `mudclub`
+    * password: `EtClausi` (long story).
     * privileges: capable of creating databases.
 
 ## Configuration
