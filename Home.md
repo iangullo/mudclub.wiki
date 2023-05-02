@@ -24,7 +24,8 @@ Today, only **Linux** is officially supported as a target operating system to ho
   * For Windows: No luck there, apart from tutorials on how to setup a development enviroment.
   * Cloud: Use a dedicated (paid) cloud service that supports hosting Rails applications - e.g. [Render](https://render.com/docs/deploy-rails) or [Heroku](https://devcenter.heroku.com/articles/getting-started-with-rails7)
 
-* **Access:** Make sure you can access the IP address of the host where you have deployed MudClub
+### Access
+Make sure you can access the IP address of the host where you have deployed MudClub
   * Point your favorite web-browser to the DNS or IP address of the host where you have installed MudClub.
   * Default User: `admin@mudclub.org`
   * Default Password: `mudclub-admin`
