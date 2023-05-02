@@ -49,11 +49,12 @@ Make sure you can access the IP address of the host where you have deployed MudC
     * privileges: capable of creating databases.
 
 ## Configuration
-Key files to edit to deploy your own server.
-* **assets/images:** All application icons are stored here. Feel free to edit/modify them with your own versions - e.g. 'clublogo.png' is used only to establish the html favicon.* **database.yml**: database type, connection and access credentials.
+Key files to edit to deploy your own server - automatically managed if using [mudclub-installer](https://github.com/iangullo/mudclub-installer/wiki#mudclub-installation):
+* **assets/images:** All application icons are stored here. Feel free to edit/modify them with your own versions.
+* **database.yml**: database type, connection and access credentials.
 * **config**: Configuration files that you should consider editing before deploying your own server
   * **database.yml**: user/password for PostgreSQL access.
-  * **secrets.yml**: strongly advise to edit this to create your own secret key.
+  * **secrets.yml**: need edit this to set up your own local secret key.
   * **storage.yml**: where you will be storing your data files - local storage by default.
   * **locales**: locale translation files - English and Spanish available for the moment. If you wish to contribute with new locales, feel free to reach out to me!
   * **initializers/locale & initializers/phonelib**: feel free to adapt to your own preference.
