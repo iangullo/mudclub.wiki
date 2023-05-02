@@ -16,7 +16,7 @@ As it is ([v0.7](https://github.com/iangullo/mudclub/releases/tag/v0.7)) MudClub
 
 Access to who can do what depends on the user role and ownership (e.g. only a teams coach can edit that teams training sessions).
 
-## [Getting Started]() ##
+## Getting Started:##
 Today, only **Linux** is officially supported as a target to host MudClub. However, if you have experience deploying Ruby on Rails apps in other platforms, you should be fine - I would appreciate any feedback on these (if any).
 * **[Install](https://github.com/iangullo/mudclub/wiki/Installation)** There's an automated [mudclub-installer](https://github.com/iangullo/mudclub-installer/releases/tag/v0.1.0). Tested to work on **Debian 12** - appreciate any feedback on other installations (if any).
 
