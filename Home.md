@@ -18,7 +18,7 @@ Access to who can do what depends on the user role and ownership (e.g. only a te
 
 ## Getting Started:
 Today, only **Linux** is officially supported as a target to host MudClub. However, if you have experience deploying Ruby on Rails apps in other platforms, you should be fine - I would appreciate any feedback on these (if any).
-* **[Install](https://github.com/iangullo/mudclub/wiki/Installation)** There's an automated [mudclub-installer](https://github.com/iangullo/mudclub-installer/releases/tag/v0.1.0). Tested to work on **Debian 12** - appreciate any feedback on other installations (if any).
+* **[Install](https://github.com/iangullo/mudclub-installer/wiki#mudclub-installation)** There's an automated installer - tested to work on **Debian 12** - appreciate any feedback on other installations (if any).
 
 * **Access:** Make sure you can access the IP address of the host where you have deployed MudClub
   * Point your favorite web-browser to the DNS or IP address of the host where you have installed MudClub.
