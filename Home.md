@@ -22,8 +22,8 @@ Today, only **Linux** is officially supported as a target to host MudClub. Howev
 
 * **Access:** Make sure you can access the IP address of the host where you have deployed MudClub
   * Point your favorite web-browser to the DNS or IP address of the host where you have installed MudClub.
-  * Default User: "admin@mudclub.org"
-  * Default Password: "mudclub-admin"
+  * Default User: `admin@mudclub.org`
+  * Default Password: `mudclub-admin`
   * Web pages are reponsive and you should be able to access with any modern javascript-capable mobile or PC web browser.
 * Thats it! 
 
