@@ -6,19 +6,20 @@ This installer performs the following operations:
  2. Create local `mudclub` user/group to manage the MudClub server.
  3. Create the required [PostgreSQL](https://www.postgresql.org/) database and user.
  4. Compile all necessary gems, assets and javascript packages.
- 5. Configure [nginx](https://www.nginx.com/) to serve mudclub pages externally via HTTPS.
+ 5. Configure [nginx](https://www.nginx.com/) to serve MudClub pages externally via HTTPS.
  6. Copy to scripts to launch/stop/udpate the MudClub server to `/usr/local/bin`.
  7. Attempt to install a 'mudclub' system service - using [pleaserun](https://github.com/jordansissel/pleaserun#readme).
 
-And voilá: you should be able to load the MudClub site by accessing the server's IP address with any web browser.
-  * Default User: "admin@mudclub.org"
-  * Default Password: "mudclub-admin"
+And voilá: you should be able to load your MudClub site by accessing the server's IP address with any web browser.
+  * Default User: `admin@mudclub.org`
+  * Default Password: `mudclub-admin`
 
 ## Recommendations:
 ### Domain Name
-I strongly advise to get a valid DNS bound to access the server from the internet. Without this, you will only be able to connect to the MudClub server from the local network.
+I strongly advise to get a valid DNS bound to access the server from the internet. Without this, you will only be able to connect to the MudClub server from the local network. A Dynamic DNS provider - such as [FreeDNS](https://freedns.afraid.org/) is ok for this.
 
-Furthermore, make sure the server's network router is configured to redirect HTTP (and HTTPs) traffic from the internet to the MudClub server.
+Make sure the server's network router is configured to forward HTTP (and HTTPs) requests from the internet to the MudClub server using the right TCP port (80 or 443, depending on your setup).
+
 ### SSL encryption
 If you wish to use **SSL** for _**increased security*_ in communications, you will need:
  * Valid DNS entry linked to your server - a Dynaminc DNS such as [Afraid](https://freedns.afraid.org/) is ok.
