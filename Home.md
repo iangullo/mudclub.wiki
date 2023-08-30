@@ -4,7 +4,7 @@ MudClub was born to scratch a personal itch: an open source tool to manage my ow
 
 ![Season-index](https://user-images.githubusercontent.com/87307767/230015699-2f359ba8-8baf-4985-9f55-b9fe7ebed214.png)
 
-As it is ([v0.7](https://github.com/iangullo/mudclub/releases/tag/v0.7)) MudClub is a webserver application - ruby on rails - that allows connections (using modern javascript-capable web browsers) to manage any generic team sports club:
+As it is ([v0.9](https://github.com/iangullo/mudclub/releases/tag/v0.9)) MudClub is a webserver application - ruby on rails - that allows connections (using modern javascript-capable web browsers) to manage any generic team sports club:
 * Users - who can connect to the server, with 3 profiles allowed (regular user, coach, and admin).
 * Seasons - dates, teams, locations and practice times for a season.
 * Players
