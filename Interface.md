@@ -8,7 +8,6 @@ Offer Quick access to general navigation usign buttons & dropdowns. Tailored to 
 
 
 ![Topbar-mini](https://github.com/iangullo/mudclub/assets/87307767/a55af89f-a949-4b5a-a1b4-256966699338)
-7c21a9de.png)
 
 ## Teams
 Access the user's teams for this season or all teams for a specific season. Teams can be created and deleted only by an administrator. They can be managed by their coaches or an administrator.
