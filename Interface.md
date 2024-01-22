@@ -65,7 +65,7 @@ A training session will also have associated date & time as well as targets (def
 
 * All training session fields are editable.
 
-![Team-train-edit](https://user-images.githubusercontent.com/87307767/230017731-97666e9c-f3ac-4f0a-84d4-7cfe46f51b0a.png)
+![Team-train-edit](https://github.com/iangullo/mudclub/assets/87307767/31ef21e1-853b-4947-a91e-37f6d7cfaae3)
 
 * Training Tasks can be edited and added - each task is linked to a Drill with a proposed duration and editable remarks.
 
@@ -93,7 +93,7 @@ MudClub users of our server - idenfied by an email, authenticated with a passwor
 
 ![User-index](https://user-images.githubusercontent.com/87307767/230118268-b8bfb150-2406-47f8-b4a1-0209bfd237bd.png)
 
-![User-edit](https://user-images.githubusercontent.com/87307767/230118310-61a2b7e8-2df2-46a4-8f2d-5a21ef8a8bee.png)
+![User-edit](https://github.com/iangullo/mudclub/assets/87307767/e4c796d0-9664-4ed3-a630-2e9aac030c27)
 
 ### Sports
 View & manage different aspects of sports installed in MudClub - only basketball supported today - to be considered in the application:
