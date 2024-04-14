@@ -4,7 +4,7 @@ MudClub was born to scratch a personal itch: an open source tool to manage my ow
 
 ![Season-index](https://github.com/iangullo/mudclub/assets/87307767/0f250c00-dc14-4859-9cbe-a10a35952c76)
 
-As it is ([v1.0.8-beta](https://github.com/iangullo/mudclub/releases/tag/v1.0.8-beta)) MudClub is a webserver application - ruby on rails - that allows connections (using modern javascript-capable web browsers) to manage any generic team sports club:
+As it is ([v1.0.9-beta](https://github.com/iangullo/mudclub/releases/tag/v1.0.9-beta)) MudClub is a webserver application - ruby on rails - that allows connections (using modern javascript-capable web browsers) to manage any generic team sports club:
 * Server management - only available to admin users:
   * Users - who can connect to the server, with 4 profiles allowed (regular user, coach, manager, and admin).
   * Seasons - dates for each season.
@@ -32,8 +32,8 @@ Make sure you can access the IP address of the host where you have deployed MudC
   * Point your favorite web-browser to the DNS or IP address of the host where you have installed MudClub.
   * Default User: `admin@mudclub.org`
   * Default Password: `mudclub-admin`
-  * Web pages are reponsive and you should be able to access with any modern javascript-capable mobile or PC web browser.
-* Thats it! 
+  * Web pages are responsive and you should be able to access with any modern javascript-capable mobile or PC web browser.
+* That's it! 
 
 ## [Interface](https://github.com/iangullo/mudclub/wiki/Interface)
 * **MudClub Topbar:** Offers responsive application topbar menus.
