@@ -4,10 +4,9 @@ MudCLub offers a responsive user interface to access the different features.
 ## Topbar: General menus
 Offer Quick access to general navigation usign buttons & dropdowns. Tailored to the user profile.
 
-![Topbar-full](https://github.com/iangullo/mudclub/assets/87307767/d18f9c64-ca0b-41ae-afb6-ff583c283539)
+![Topbar-full](https://github.com/user-attachments/assets/d0f1e7de-56fa-444f-8abe-99a06864c6e6)
 
-
-![Topbar-mini](https://github.com/iangullo/mudclub/assets/87307767/a55af89f-a949-4b5a-a1b4-256966699338)
+![Topbar-mini](https://github.com/user-attachments/assets/c42d7aef-dc4f-4ea6-b438-3fd502965ad3)
 
 ## Teams
 Access the user's teams for this season or all teams for a specific season. Teams can be created and deleted only by an administrator. They can be managed by their coaches or an administrator.
@@ -84,21 +83,21 @@ A Drill can be edited only by its creator - or an administrator.
 ![Drill-edit](https://user-images.githubusercontent.com/87307767/230118171-b9bd2bf3-0b25-4994-b6ec-9f747660e3dd.png)
 
 ## Management
-### Club name & logo
-
-![Club-name-logo](https://user-images.githubusercontent.com/87307767/230119061-4b35a789-e18e-486f-8e3e-a7e7401b6923.png)
+### Club definition
+Edit Club logo, name, nick name, and contact details.
+![Club-edit](https://github.com/user-attachments/assets/63cfbd6b-b940-42ef-a3db-d23812c60032)
 
 ### Users
-MudClub users of our server - idenfied by an email, authenticated with a password and with a defined role (User, Coach, or Admministrator).
+MudClub users of our server - idenfied by an email, authenticated with a password and with a defined role (User, Coach, Manager, Secretary or Admministrator).
 
 ![User-index](https://user-images.githubusercontent.com/87307767/230118268-b8bfb150-2406-47f8-b4a1-0209bfd237bd.png)
 
-![User-edit](https://github.com/iangullo/mudclub/assets/87307767/e4c796d0-9664-4ed3-a630-2e9aac030c27)
+![User-create](https://github.com/user-attachments/assets/f3c30f56-84b1-48e9-9a02-3cb9d47144a9)
 
 ### Sports
 View & manage different aspects of sports installed in MudClub - only basketball supported today - to be considered in the application:
 
-![Sport-show](https://github.com/iangullo/mudclub/assets/87307767/19011466-a515-44cc-9de9-8bbb9eaccec1)
+![Sport-show](https://github.com/user-attachments/assets/778a353a-4fb0-4602-bdbe-031301b456cd)
 
 * Rules: Applicable rulesets that can be associated to each category.
 
@@ -113,15 +112,15 @@ View & manage different aspects of sports installed in MudClub - only basketball
 ![Competitions-index](https://github.com/iangullo/mudclub/assets/87307767/97ef2046-ce80-48e3-b74b-bc471a34e3fc)
 
 ### Seasons
-Manage Club Seasons, including.
+Manage Seasons in the server, including.
 
-![Season-index](https://user-images.githubusercontent.com/87307767/230118506-451d590e-e7f6-4c28-8403-f4fd676ea767.png)
+![Season-index](https://github.com/user-attachments/assets/b388df4d-307b-452d-bbca-c5c451fa3c37)
 
 * Create/Edit a season with start and end dates.
 
 ![Season-edit](https://user-images.githubusercontent.com/87307767/230019356-94e465ac-82c7-4d32-a8a8-16e239525ecf.png)
 
-* Define the club teams for each season.
+* Manage the club teams for each season.
 
 ![Team-index](https://github.com/iangullo/mudclub/assets/87307767/b9ca89af-d53d-4407-ac96-51ef64cf5918)
 
