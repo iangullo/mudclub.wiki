@@ -4,9 +4,9 @@ MudCLub offers a responsive user interface to access the different features.
 ## Topbar: General menus
 Offer Quick access to general navigation usign buttons & dropdowns. Tailored to the user profile.
 
-![Topbar-full](https://github.com/user-attachments/assets/d0f1e7de-56fa-444f-8abe-99a06864c6e6)
+![Topbar-regular](https://github.com/user-attachments/assets/de2be468-4579-4623-8e30-86204b53053a)
 
-![Topbar-mini](https://github.com/user-attachments/assets/c42d7aef-dc4f-4ea6-b438-3fd502965ad3)
+![Topbar-mini](https://github.com/user-attachments/assets/bd7590ec-a56f-416e-8d64-967b5916a933)
 
 ## Teams
 Access the user's teams for this season or all teams for a specific season. Teams can be created and deleted only by an administrator. They can be managed by their coaches or an administrator.
