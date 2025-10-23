@@ -78,12 +78,14 @@ Repository of exercises searchable by title, kind or skills. Drills can be creat
 
 ![Drill-index](https://github.com/user-attachments/assets/6f8aff33-3475-4592-986d-d72e216e71d6)
 
-A Drill can be edited only by its creator - or an administrator.
+### Drill: Edit
+A Drill can be created by coaches or club managers. a drill can be created only by its author or a club manager.
 
 ![Drill-edit](https://github.com/user-attachments/assets/6d1c6040-2746-4552-8044-c25084a6ff46)
 
 Apart from adding a description and defining the kind, space, targets and skills that the drill is designed to work on, drills can be broken down into multiple steps, each with optional text explanation and/or diagram.
 
+### Drill: Diagrams
 Diagrams can be loaded from image files:
 <img width="671" height="508" alt="drill-diagram-loader" src="https://github.com/user-attachments/assets/4d4baaf9-5f7a-4298-a01c-bcfe830e5725" />
 
