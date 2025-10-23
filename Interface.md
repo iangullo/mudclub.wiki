@@ -4,27 +4,28 @@ MudCLub offers a responsive user interface to access the different features.
 ## Topbar: General menus
 Offer Quick access to general navigation usign buttons & dropdowns. Tailored to the user profile.
 
-![Topbar-regular](https://github.com/user-attachments/assets/de2be468-4579-4623-8e30-86204b53053a)
+![Topbar-regular](https://github.com/user-attachments/assets/276fceb0-2203-43df-9c67-6975e2b409f8)
 
-![Topbar-mini](https://github.com/user-attachments/assets/bd7590ec-a56f-416e-8d64-967b5916a933)
+![Topbar-mini](https://github.com/user-attachments/assets/e47a28e2-84fc-4f49-b7da-29f64b8702ae)
 
 ## Teams
 Access the user's teams for this season or all teams for a specific season. Teams can be created and deleted only by an administrator. They can be managed by their coaches or an administrator.
 
-![Team-show](https://github.com/iangullo/mudclub/assets/87307767/9d95cd9b-2d2a-44e8-902e-47be6fa72de9)
+![Team-show](https://github.com/iangullo/mudclub/assets/30cfd4df-06ae-42ab-a403-f075188511a5)
 
 ### Team: Roster
+
 View or edit players that form part of a team.
 
 ### Team: Targets
 View or edit a team's targets.
 
-![Team-Targets](https://github.com/iangullo/mudclub/assets/87307767/e44f3f85-33ff-417a-a0d9-1c6558d5e969)
+![Team-Targets](https://github.com/user-attachments/assets/db38baca-9404-4706-8f98-86a60e5d4b65)
 
 ### Team: Plan
 View or edit a team training plan per month.
 
-![Team-plan](https://github.com/iangullo/mudclub/assets/87307767/4fd4fefa-fce1-43ef-8da3-e65ebc7e788d)
+![Team-plan](https://github.com/iangullo/mudclub/assets/87307767/5ca427e4-7300-4c00-bfc6-12dd68073d52)
 
 ### Team: Training slots
 View training slots assigned to a team (days, times and locations).
@@ -32,8 +33,7 @@ View training slots assigned to a team (days, times and locations).
 ### Team: Edit
 Change team name, category, division, home-court, applicable rules (conceived for basketball) and coaches.
 
-![Team-edit](https://github.com/iangullo/mudclub/assets/87307767/2c502572-944c-4da7-9bc3-18db55259e4b)
-
+![Team-edit](https://github.com/iangullo/mudclub/assets/87307767/c2892e33-29b3-4884-a66c-9c7ead61edd4)
 
 ### Team: Calendar
 View upcoming team events and delete or plan new events.
@@ -76,32 +76,41 @@ A holiday will only have a name. If it is created for the Club season and not fo
 ## Drills
 Repository of exercises searchable by title, kind or skills. Drills can be created by users that are also coaches.
 
-![Drill-index](https://user-images.githubusercontent.com/87307767/230117970-aaee6960-57e0-43b8-8570-053f9f684469.png)
+![Drill-index](https://github.com/user-attachments/assets/6f8aff33-3475-4592-986d-d72e216e71d6)
 
 A Drill can be edited only by its creator - or an administrator.
 
-![Drill-edit](https://user-images.githubusercontent.com/87307767/230118171-b9bd2bf3-0b25-4994-b6ec-9f747660e3dd.png)
+![Drill-edit](https://github.com/user-attachments/assets/6d1c6040-2746-4552-8044-c25084a6ff46)
+
+Apart from adding a description and defining the kind, space, targets and skills that the drill is designed to work on, drills can be broken down into multiple steps, each with optional text explanation and/or diagram.
+
+Diagrams can be loaded from image files:
+<img width="671" height="508" alt="drill-diagram-loader" src="https://github.com/user-attachments/assets/4d4baaf9-5f7a-4298-a01c-bcfe830e5725" />
+
+Or created/modified with the in-built SVG editor that allows placing of objects,drawing arrows (passing, shooting, etc) adn modifying colours or position of each object.
+<img width="567" height="598" alt="drill-diagram-editor" src="https://github.com/user-attachments/assets/24e49ad7-ef46-433b-a166-8c5f98eb4712" />
+
+**Note: **This diagram editor is not yet really functional for touch interfaces
 
 ## Management
 ### Club definition
 Edit Club logo, name, nick name, and contact details.
-![Club-edit](https://github.com/user-attachments/assets/63cfbd6b-b940-42ef-a3db-d23812c60032)
+
+![Club-edit](https://github.com/user-attachments/assets/695bc4c7-9974-44e1-89f4-cac8ac2a9bb0)
 
 ### Users
-MudClub users of our server - idenfied by an email, authenticated with a password and with a defined role (User, Coach, Manager, Secretary or Admministrator).
+MudClub users of our server - identified by an email, authenticated with a password and with a defined role (User, Coach, Manager, Secretary or Administrator).
 
-![User-index](https://user-images.githubusercontent.com/87307767/230118268-b8bfb150-2406-47f8-b4a1-0209bfd237bd.png)
+![User-index](https://github.com/user-attachments/assets/27feb67a-27fe-44d0-87d1-4b769b3043bb)
 
 ![User-create](https://github.com/user-attachments/assets/f3c30f56-84b1-48e9-9a02-3cb9d47144a9)
 
 ### Sports
 View & manage different aspects of sports installed in MudClub - only basketball supported today - to be considered in the application:
 
-![Sport-show](https://github.com/user-attachments/assets/778a353a-4fb0-4602-bdbe-031301b456cd)
+![Sport-show](https://github.com/user-attachments/assets/8e8f304e-8264-49d9-b626-ea5523b381ea)
 
 * Rules: Applicable rulesets that can be associated to each category.
-
-![Sport-rules](https://github.com/iangullo/mudclub/assets/87307767/043e3b73-1051-4931-9439-1cfb86eaaece)
 
 * Categories: Competitions for each team, defined by name, age group and sex.
 
@@ -118,7 +127,7 @@ Manage Seasons in the server, including.
 
 * Create/Edit a season with start and end dates.
 
-![Season-edit](https://user-images.githubusercontent.com/87307767/230019356-94e465ac-82c7-4d32-a8a8-16e239525ecf.png)
+![Season-edit](https://github.com/user-attachments/assets/03812527-064b-45a4-a1a4-0f6262428127)
 
 * Manage the club teams for each season.
 
