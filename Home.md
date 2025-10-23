@@ -22,7 +22,7 @@ Access to who can do what depends on the user role and ownership (e.g. only a te
 ## Getting Started
 Today, only **Linux** is officially supported as a target operating system to host MudClub. However, if you have experience deploying Ruby on Rails apps in other platforms, you should be fine - I would appreciate any feedback on these (if any).
 ### Installation
-  * For Linux systems: Use the [mudclub-installer](https://github.com/iangullo/mudclub-installer/wiki#mudclub-installation) - tested to work on **Debian 12** - appreciate any feedback on other installations (if any).
+  * For Linux systems: Use the [mudclub-installer](https://github.com/iangullo/mudclub-installer/wiki#mudclub-installation) - tested to work on **Debian 12** - appreciate any feedback on other installations (if any). It needs an update (any help would be appreciated).
   * For OSX: Check this [article](https://medium.com/geekculture/postgresql-rails-and-macos-16248ddcc8ba) as a starting point.
   * For Windows: No luck there, apart from tutorials on how to setup a development enviroment.
   * Cloud: Use a dedicated (paid) cloud service that supports hosting Rails applications - e.g. [Render](https://render.com/docs/deploy-rails) or [Heroku](https://devcenter.heroku.com/articles/getting-started-with-rails7)
@@ -53,7 +53,8 @@ Make sure you can access the IP address of the host where you have deployed MudC
 
 ## Configuration
 Key files to edit to deploy your own server - automatically managed if using [mudclub-installer](https://github.com/iangullo/mudclub-installer/wiki#mudclub-installation):
-* **assets/images:** All application icons are stored here. Feel free to edit/modify them with your own versions.
+* **assets/images:** Application icon is stored here. Feel free to edit/modify them with your own version.
+* **assets/symbols:** icons for UI elements, sports concepts and such are stored here as SVG symbols. Feel free to edit/modify or add own.
 * **database.yml**: database type, connection and access credentials.
 * **config**: Configuration files that you should consider editing before deploying your own server
   * **database.yml**: user/password for PostgreSQL access.
