@@ -86,8 +86,8 @@ A Drill can be created by coaches or club managers. a drill can be created only 
 Apart from adding a description and defining the kind, space, targets and skills that the drill is designed to work on, drills can be broken down into multiple steps, each with optional text explanation and/or diagram.
 
 ### Drill: Diagrams
-Diagrams can be loaded from image files:
-<img width="671" height="508" alt="drill-diagram-loader" src="https://github.com/user-attachments/assets/4d4baaf9-5f7a-4298-a01c-bcfe830e5725" />
+Diagrams can be loaded from image files - clickin gon this will ask to load a file from your device filesystem:
+<img width="681" height="743" alt="diagram load" src="https://github.com/user-attachments/assets/9840b7e1-e673-4a05-ad10-2636be6c2d64" />
 
 Or created/modified with the in-built SVG editor that allows placing of objects,drawing arrows (passing, shooting, etc) adn modifying colours or position of each object.
 <img width="567" height="598" alt="drill-diagram-editor" src="https://github.com/user-attachments/assets/24e49ad7-ef46-433b-a166-8c5f98eb4712" />
